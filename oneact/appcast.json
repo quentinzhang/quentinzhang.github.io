@@ -1,0 +1,9 @@
+{
+  "version": "0.42",
+  "download": "https://oneact.withfun.com/downloads/v0.42/OneAct-macOS-arm64.zip",
+  "notes": "OneAct 0.42 adds a teleprompter that follows your voice, a gentle camera touch-up, and recording that starts the moment you press Record.\n\n- **Follow voice**: the script scrolls as you read aloud and waits when you pause or go off script. Speech recognition runs on your Mac, for English and Chinese scripts. Allow it during setup, or later from the teleprompter.\n- **Touch-up**: light, warmth, and gentle skin smoothing for the camera, live in both the preview and the file.\n- **Instant recording**: no save dialog first. Takes go to Movies/OneAct or a folder you choose, and a card after each take lets you play it back, rename it, drag it into another app, or discard it and retake.\n- **Press Space to pause** while OneAct is in front. During a take the status line shows just the clock and that hint.\n- A simpler teleprompter bar, with a text-size slider next to the speed.",
+  "minimumSystemVersion": "15.0",
+  "architecture": "arm64",
+  "notarized": true,
+  "sha256": "a6b8ceb01c07726d2b3a0fd435f41320759265f8df506f9393f1d24eca855e3b"
+}
