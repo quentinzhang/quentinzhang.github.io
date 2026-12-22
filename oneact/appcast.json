@@ -1,9 +1,10 @@
 {
-  "version": "0.42",
-  "download": "https://oneact.withfun.com/downloads/v0.42/OneAct-macOS-arm64.zip",
-  "notes": "OneAct 0.42 adds a teleprompter that follows your voice, a gentle camera touch-up, and recording that starts the moment you press Record.\n\n- **Follow voice**: the script scrolls as you read aloud and waits when you pause or go off script. Speech recognition runs on your Mac, for English and Chinese scripts. Allow it during setup, or later from the teleprompter.\n- **Touch-up**: light, warmth, and gentle skin smoothing for the camera, live in both the preview and the file.\n- **Instant recording**: no save dialog first. Takes go to Movies/OneAct or a folder you choose, and a card after each take lets you play it back, rename it, drag it into another app, or discard it and retake.\n- **Press Space to pause** while OneAct is in front. During a take the status line shows just the clock and that hint.\n- A simpler teleprompter bar, with a text-size slider next to the speed.",
+  "version": "0.43",
+  "download": "https://oneact.withfun.com/downloads/v0.43/OneAct-macOS-arm64.zip",
+  "notes": "OneAct 0.43 has a new recording window, and records landscape and portrait in one take.\n\n- New recording window: the picture takes most of the space, and every control sits in one bar below it. In English and Chinese.\n- Landscape and portrait together: save a 16:9 and a 9:16 movie from the same take.\n- Script captions: the sentence you are reading, in the picture and in an .srt file beside each movie.\n- Media + Camera: talk over a picture or a PDF, and turn pages as you record.\n- Part of the screen: record only the area you drag out, and press ⌥⌘F to zoom in on the pointer.\n- Quitting during a take now offers to save it first. A crash that could happen when setup finished on first launch is fixed.\n- OneAct stays free to use, but is no longer open source. Versions 0.40 to 0.42 remain under GPL-3.0.",
   "minimumSystemVersion": "15.0",
   "architecture": "arm64",
   "notarized": true,
-  "sha256": "a6b8ceb01c07726d2b3a0fd435f41320759265f8df506f9393f1d24eca855e3b"
+  "sha256": "c49085459b2907945da729c8812fcb53a7d225830fe1250de204f1173103bdfb",
+  "notesZhHans": "OneAct 0.43 换上了全新的录制界面，一次录制就能同时得到横版和竖版。\n\n- 新的录制界面：画面占据主要空间，所有操作收进底部的一条控制台。支持中文和英文。\n- 横竖双版：同一次录制，同时存下 16:9 和 9:16 两个影片。\n- 稿件字幕：把正在读的那一句放进画面，并在每个影片旁边存一份 .srt。\n- 图片/PDF + 摄像头：对着一张图片或一个 PDF 讲，边录边翻页。\n- 只录屏幕的一部分：只录你拖出来的那一块，按 ⌥⌘F 放大光标附近。\n- 录制中退出会先询问是否保存；修复首次启动完成授权时可能崩溃的问题。\n- OneAct 仍可免费使用，但不再开源。0.40 至 0.42 继续适用 GPL-3.0。"
 }
